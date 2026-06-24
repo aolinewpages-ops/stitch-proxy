@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/stitch.js": {
+      "maxDuration": 60
+    }
+  }
+}
